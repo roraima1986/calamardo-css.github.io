@@ -1,0 +1,280 @@
+:root {
+    --ball-width: 340px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.layout {    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.layout__container {
+    background-color: white;
+    position: relative;
+    width: 900px;
+    height: 600px;
+    overflow: hidden;
+    border: 10px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout__img {
+    display: none;
+    position: absolute;
+    height: 540px;
+    opacity: 0.4;
+    z-index: 3;
+}
+
+/* estilos calamardo */
+.layout__calamardo {
+    position: absolute;
+    top: 25px;
+    width: 470px;
+    height: 300px;
+    border-radius: 50%;
+    border: 8px solid black;
+    background-color: #87D1C8;
+}
+
+.layout__calamardo::before {
+    content: '';
+    position: absolute;
+    top: 270px;
+    left: 108px;
+    width: 225px;
+    height: 100px;
+    border: 9px solid black;
+    border-top: 0px solid transparent;
+    border-bottom: 0px solid transparent;
+    background-color: #87D1C8;
+    z-index: 2;
+}
+
+.calamardo__eye-left,
+.calamardo__eye-right {
+    position: absolute;
+    top: 153px;
+    left: 108px;
+    width: 111px;
+    height: 160px;
+    border-radius: 50%;
+    border: 6px solid black;
+    background-color:  #FEFBC8;
+    z-index: 2;
+    overflow: hidden;
+}
+
+.calamardo__eye-right {    
+    left: 215px;    
+}
+
+.eye-left__eyelid,
+.eye-right__eyelid {
+    position: absolute;
+    top: -12px;
+    left: -8px;
+    width: 110px;
+    height: 90px;
+    border: 5px solid black;
+    background-color: #87D1C8;
+    z-index: 2;
+}
+
+.eye-left__pupil,
+.eye-right__pupil {
+    position: absolute;
+    top: 70px;
+    left: 45px;
+    width: 20px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color: #8A2103;
+}
+
+.eye-left__eyelid::before,
+.eye-right__eyelid::before {
+    content: '';
+    position: absolute;
+    top: 62px;
+    left: 30px;
+    width: 50px;
+    height: 3px;
+    border: 3px solid black;
+    border-radius: 35%;
+}
+
+.eye-right__pupil {
+    left: 35px;
+}
+
+.calamardo__nose {
+    position: absolute;
+    top: 282px;
+    left: 160px;
+    width: 112px;
+    height: 210px;
+    border: 8px solid black;
+    border-top: none;
+    background-color: #87D1C8;
+    z-index: 2;
+    border-radius: 100% 100% 85% 85%;
+}
+
+.calamardo__mouth {
+    position: absolute;
+    top: 361px;
+    left: 54px;
+    width: 330px;
+    height: 70px;
+    border: 8px solid black;
+    border-radius: 20% 20% 15% 15% / 45% 45% 45% 45%; 
+    background-color: #87D1C8;
+}
+
+.mouth__lip {
+    position: absolute;
+    top: 28px;
+    left: 19px;
+    width: 275px;
+    height: 4px;
+    background-color: black;
+}
+
+.mouth__lip::before {
+    content: '';
+    position: absolute;
+    top: -12px;
+    left: -2px;
+    border: 4px solid transparent;
+    border-left: 6px solid black;
+    width: 30px;
+    height: 28px;
+    border-radius: 100%;
+}
+
+.mouth__lip::after {
+    content: '';
+    position: absolute;
+    top: -12px;
+    right: -4px;
+    border: 4px solid transparent;
+    border-right: 6px solid black;
+    width: 30px;
+    height: 28px;
+    border-radius: 100%;
+}
+
+.calamardo__eyebrow-left {
+    position: absolute;
+    z-index: 6;
+    top: 135px;
+    left: 105px;
+    height: 25px;
+    width: 122px;
+    border-bottom: 10px solid black;
+    border-radius: 50%;
+    transform: rotate(3deg);
+}
+
+.calamardo__eyebrow-right {
+    position: absolute;
+    z-index: 6;
+    top: 100px;
+    left: 227px;
+    height: 65px;
+    width: 90px;
+    border: 8px solid black;
+    border-radius: 100%;
+    transform: rotate(12deg);
+    clip-path: inset(0 0 50% 0);
+}
+
+.calamardo__freckles1 {
+    position: absolute;
+    top: 64px;
+    left: 44px;
+    width: 15px;
+    height: 9px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles2 {
+    position: absolute;
+    top: 35px;
+    left: 81px;
+    width: 17px;
+    height: 10px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles3 {
+    position: absolute;
+    top: 43px;
+    left: 119px;
+    width: 17px;
+    height: 10px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles4 {
+    position: absolute;
+    top: 34px;
+    left: 201px;
+    width: 21px;
+    height: 11px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles5 {
+    position: absolute;
+    top: 8px;
+    left: 181px;
+    width: 18px;
+    height: 10px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles6 {
+    position: absolute;
+    top: 46px;
+    left: 295px;
+    width: 20px;
+    height: 9px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles7 {
+    position: absolute;
+    top: 38px;
+    left: 335px;
+    width: 19px;
+    height: 11px;
+    background-color: #116454;
+    border-radius: 50%;
+}
+
+.calamardo__freckles7 {
+    position: absolute;
+    top: 61px;
+    left: 382px;
+    width: 19px;
+    height: 11px;
+    background-color: #116454;
+    border-radius: 50%;
+}
